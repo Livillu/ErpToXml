@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CancelInvoice xsi:schemaLocation="urn:GEINV:eInvoiceMessage:A0501:3.1 A0501.xsd" xmlns="urn:GEINV:eInvoiceMessage:A0501:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CancelInvoiceNumber>AD48307991</CancelInvoiceNumber>
+  <InvoiceDate>20180110</InvoiceDate>
+  <BuyerId>22916864</BuyerId>
+  <SellerId>22916864</SellerId>
+  <CancelDate>20180110</CancelDate>
+  <CancelTime>16:20:43</CancelTime>
+  <CancelReason>發票開錯了</CancelReason>
+  <ReturnTaxDocumentNumber>AC02145502</ReturnTaxDocumentNumber>
+</CancelInvoice>

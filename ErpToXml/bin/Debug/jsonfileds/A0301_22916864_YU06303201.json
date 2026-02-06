@@ -1,0 +1,22 @@
+﻿[
+  {
+    "RejectInvoiceNumber": "AD48308000",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "RejectDate": "20180111",
+    "RejectTime": "17:02:44",
+    "RejectReason": "不爽退回拒收發票號碼",
+    "Remark": null
+  },
+  {
+    "RejectInvoiceNumber": "AD48308001",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "RejectDate": "20180111",
+    "RejectTime": "17:02:44",
+    "RejectReason": "不爽退回拒收發票號碼",
+    "Remark": null
+  }
+]

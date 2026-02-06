@@ -1,0 +1,20 @@
+﻿[
+  {
+    "CancelInvoiceNumber": "AD48308002",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180112",
+    "CancelTime": "11:57:13",
+    "Remark": null
+  },
+  {
+    "CancelInvoiceNumber": "AD48308003",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180112",
+    "CancelTime": "11:57:13",
+    "Remark": null
+  }
+]

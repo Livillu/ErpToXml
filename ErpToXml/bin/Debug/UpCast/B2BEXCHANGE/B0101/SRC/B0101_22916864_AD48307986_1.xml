@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Allowance xsi:schemaLocation="urn:GEINV:eInvoiceMessage:B0101:3.1 B0101.xsd" xmlns="urn:GEINV:eInvoiceMessage:B0101:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Main>
+    <AllowanceNumber>AD48307986</AllowanceNumber>
+    <AllowanceDate>20180108</AllowanceDate>
+    <Seller>
+      <Identifier>22916864</Identifier>
+      <Name>沛鑫包裝科技股份有限公司</Name>
+      <Address>嘉義縣水上鄉中庄村7號</Address>
+      <PersonInCharge>黃福全</PersonInCharge>
+      <TelephoneNumber>05-2891306</TelephoneNumber>
+      <FacsimileNumber>05-2891212</FacsimileNumber>
+      <CustomerNumber>10613</CustomerNumber>
+    </Seller>
+    <Buyer>
+      <Identifier>22916864</Identifier>
+      <Name>品勝股份有限公司</Name>
+      <TelephoneNumber>05-5911000</TelephoneNumber>
+      <FacsimileNumber>05-5911919</FacsimileNumber>
+      <CustomerNumber>10613</CustomerNumber>
+    </Buyer>
+    <AllowanceType>1</AllowanceType>
+  </Main>
+  <Details>
+    <ProductItem>
+      <OriginalInvoiceDate>20180108</OriginalInvoiceDate>
+      <OriginalInvoiceNumber>AD48307986</OriginalInvoiceNumber>
+      <OriginalDescription>成-紅葡萄柚糖漿1KG(曲線瓶)-大陸版A1-4</OriginalDescription>
+      <Quantity>470</Quantity>
+      <Unit>PCS</Unit>
+      <UnitPrice>0.77</UnitPrice>
+      <Amount>362</Amount>
+      <Tax>18</Tax>
+      <AllowanceSequenceNumber>1</AllowanceSequenceNumber>
+      <TaxType>1</TaxType>
+    </ProductItem>
+  </Details>
+  <Amount>
+    <TaxAmount>18</TaxAmount>
+    <TotalAmount>362</TotalAmount>
+  </Amount>
+</Allowance>

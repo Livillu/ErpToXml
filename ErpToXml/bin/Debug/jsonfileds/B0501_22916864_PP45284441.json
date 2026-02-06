@@ -1,0 +1,32 @@
+﻿[
+  {
+    "CancelAllowanceNumber": "AD48307992",
+    "AllowanceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:25:58",
+    "CancelReason": "誤開折讓證明",
+    "Remark": "折讓證明作廢"
+  },
+  {
+    "CancelAllowanceNumber": "AD48307993",
+    "AllowanceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:25:58",
+    "CancelReason": "誤開折讓證明",
+    "Remark": "折讓證明作廢"
+  },
+  {
+    "CancelAllowanceNumber": "AD48307994",
+    "AllowanceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:25:58",
+    "CancelReason": "誤開折讓證明",
+    "Remark": "折讓證明作廢"
+  }
+]

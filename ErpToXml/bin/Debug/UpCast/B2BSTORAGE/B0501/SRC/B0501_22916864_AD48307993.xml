@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CancelAllowance xsi:schemaLocation="urn:GEINV:eInvoiceMessage:B0501:3.1 B0501.xsd" xmlns="urn:GEINV:eInvoiceMessage:B0501:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CancelAllowanceNumber>AD48307993</CancelAllowanceNumber>
+  <AllowanceDate>20180110</AllowanceDate>
+  <BuyerId>22916864</BuyerId>
+  <SellerId>22916864</SellerId>
+  <CancelDate>20180111</CancelDate>
+  <CancelTime>16:25:58</CancelTime>
+  <CancelReason>誤開折讓證明</CancelReason>
+  <Remark>折讓證明作廢</Remark>
+</CancelAllowance>

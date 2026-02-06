@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<InvoiceConfirm xsi:schemaLocation="urn:GEINV:eInvoiceMessage:A0102:3.1 A0102.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:GEINV:eInvoiceMessage:A0102:3.1">
+  <InvoiceNumber>AD48308008</InvoiceNumber>
+  <InvoiceDate>20180111</InvoiceDate>
+  <BuyerId>22916864</BuyerId>
+  <SellerId>22916864</SellerId>
+  <ReceiveDate>20180111</ReceiveDate>
+  <ReceiveTime>16:56:37</ReceiveTime>
+</InvoiceConfirm>

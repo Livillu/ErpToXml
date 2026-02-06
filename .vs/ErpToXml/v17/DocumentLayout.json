@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Csharp\\ErpToXml\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|d:\\csharp\\erptoxml\\erptoxml\\xmlmigoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\xmlmigoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|d:\\csharp\\erptoxml\\erptoxml\\fmigmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\fmigmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|d:\\csharp\\erptoxml\\erptoxml\\miginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\miginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|d:\\csharp\\erptoxml\\erptoxml\\winformlib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\winformlib.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ic0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ic0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ic0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ic0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\id0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\id0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ic0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ic0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ic0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ic0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ic0701.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ic0701.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\id0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\id0501.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ie0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ie0401.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|D:\\Csharp\\ErpToXml\\erptoxml\\ie0402.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}|ErpToXml\\ErpToXml.csproj|solutionrelative:erptoxml\\ie0402.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MigInfo.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\MigInfo.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\MigInfo.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\MigInfo.cs",
+              "RelativeToolTip": "ErpToXml\\MigInfo.cs",
+              "ViewState": "AgIAAHoDAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:19:10.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FMIGMain.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\FMIGMain.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\FMIGMain.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\FMIGMain.cs",
+              "RelativeToolTip": "ErpToXml\\FMIGMain.cs",
+              "ViewState": "AgIAAGMBAAAAAAAAAAAAAHABAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:19:11.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "winformlib.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\winformlib.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\winformlib.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\winformlib.cs",
+              "RelativeToolTip": "ErpToXml\\winformlib.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T03:19:25.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XmlMigOperation.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\XmlMigOperation.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\XmlMigOperation.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\XmlMigOperation.cs",
+              "RelativeToolTip": "ErpToXml\\XmlMigOperation.cs",
+              "ViewState": "AgIAANoBAAAAAAAAAAA3wOoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:51:44.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IC0401.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0401.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IC0401.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0401.cs",
+              "RelativeToolTip": "ErpToXml\\IC0401.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwEsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:25:36.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IC0401.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0401.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IC0401.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0401.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\IC0401.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:25:32.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IC0501.cs",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0501.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IC0501.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0501.cs",
+              "RelativeToolTip": "ErpToXml\\IC0501.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAowDwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:24:13.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IC0501.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0501.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IC0501.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0501.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\IC0501.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:24:02.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IC0701.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0701.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IC0701.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IC0701.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\IC0701.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:24:01.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ID0401.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\ID0401.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\ID0401.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\ID0401.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\ID0401.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:24:00.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ID0501.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\ID0501.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\ID0501.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\ID0501.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\ID0501.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:23:59.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IE0401.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IE0401.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IE0401.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IE0401.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\IE0401.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:23:57.324Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IE0402.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "D:\\Csharp\\ErpToXml\\ErpToXml\\IE0402.cs",
+              "RelativeDocumentMoniker": "ErpToXml\\IE0402.cs",
+              "ToolTip": "D:\\Csharp\\ErpToXml\\ErpToXml\\IE0402.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "ErpToXml\\IE0402.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:23:48.481Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

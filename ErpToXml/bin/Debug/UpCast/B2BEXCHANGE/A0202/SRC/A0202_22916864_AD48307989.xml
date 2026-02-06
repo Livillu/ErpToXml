@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CancelInvoiceConfirm xsi:schemaLocation="urn:GEINV:eInvoiceMessage:A0202:3.1 A0202.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="urn:GEINV:eInvoiceMessage:A0202:3.1">
+  <CancelInvoiceNumber>AD48307989</CancelInvoiceNumber>
+  <InvoiceDate>20180108</InvoiceDate>
+  <BuyerId>22916864</BuyerId>
+  <SellerId>22916864</SellerId>
+  <CancelDate>20180108</CancelDate>
+  <CancelTime>15:03:21</CancelTime>
+</CancelInvoiceConfirm>

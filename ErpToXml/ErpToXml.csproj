@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{22FE8C20-7FC8-4963-BC1B-BD1913CDEC44}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ErpToXml</RootNamespace>
+    <AssemblyName>ErpToXml</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EPPlus">
+      <HintPath>C:\Users\ray.PESESING\Downloads\EPPlus 4.1\DotNet4\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="Mono.Security">
+      <HintPath>C:\Users\ray.PESESING\Downloads\Npgsql-2.2.3-net45\Mono.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Users\ray.PESESING\Downloads\Json100r1\Bin\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Npgsql">
+      <HintPath>C:\Users\ray.PESESING\Downloads\Npgsql-2.2.3-net45\Npgsql.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.98.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Windows\Microsoft.NET\assembly\GAC_32\System.Data.SQLite\v4.0_1.0.98.0__db937bc2d44ff139\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="companysinfo.cs" />
+    <Compile Include="consol.cs" />
+    <Compile Include="ErpData.cs" />
+    <Compile Include="FlogMsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FlogMsg.Designer.cs">
+      <DependentUpon>FlogMsg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FMIGMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FMIGMain.Designer.cs">
+      <DependentUpon>FMIGMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FXmlValidate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FXmlValidate.Designer.cs">
+      <DependentUpon>FXmlValidate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0101.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0101.Designer.cs">
+      <DependentUpon>IA0101.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0102.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0102.Designer.cs">
+      <DependentUpon>IA0102.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0201.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0201.Designer.cs">
+      <DependentUpon>IA0201.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0202.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0202.Designer.cs">
+      <DependentUpon>IA0202.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0301.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0301.Designer.cs">
+      <DependentUpon>IA0301.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0302.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0302.Designer.cs">
+      <DependentUpon>IA0302.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0401.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0401.Designer.cs">
+      <DependentUpon>IA0401.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0501.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0501.Designer.cs">
+      <DependentUpon>IA0501.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IA0601.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IA0601.Designer.cs">
+      <DependentUpon>IA0601.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0101.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0101.Designer.cs">
+      <DependentUpon>IB0101.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0102.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0102.Designer.cs">
+      <DependentUpon>IB0102.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0201.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0201.Designer.cs">
+      <DependentUpon>IB0201.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0202.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0202.Designer.cs">
+      <DependentUpon>IB0202.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0401.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0401.Designer.cs">
+      <DependentUpon>IB0401.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IB0501.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IB0501.Designer.cs">
+      <DependentUpon>IB0501.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC0401.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC0401.Designer.cs">
+      <DependentUpon>IC0401.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC0501.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC0501.Designer.cs">
+      <DependentUpon>IC0501.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IC0701.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IC0701.Designer.cs">
+      <DependentUpon>IC0701.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ID0401.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ID0401.Designer.cs">
+      <DependentUpon>ID0401.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ID0501.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ID0501.Designer.cs">
+      <DependentUpon>ID0501.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IE0401.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IE0401.Designer.cs">
+      <DependentUpon>IE0401.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IE0402.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IE0402.Designer.cs">
+      <DependentUpon>IE0402.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MigInfo.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="winformlib.cs" />
+    <Compile Include="XmlMigOperation.cs" />
+    <Compile Include="XmlNet.cs" />
+    <Compile Include="Xmlsendmsg.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Xmlsendmsg.Designer.cs">
+      <DependentUpon>Xmlsendmsg.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FlogMsg.resx">
+      <DependentUpon>FlogMsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FMIGMain.resx">
+      <DependentUpon>FMIGMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FXmlValidate.resx">
+      <DependentUpon>FXmlValidate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0101.resx">
+      <DependentUpon>IA0101.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0102.resx">
+      <DependentUpon>IA0102.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0201.resx">
+      <DependentUpon>IA0201.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0202.resx">
+      <DependentUpon>IA0202.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0301.resx">
+      <DependentUpon>IA0301.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0302.resx">
+      <DependentUpon>IA0302.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0401.resx">
+      <DependentUpon>IA0401.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0501.resx">
+      <DependentUpon>IA0501.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IA0601.resx">
+      <DependentUpon>IA0601.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0101.resx">
+      <DependentUpon>IB0101.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0102.resx">
+      <DependentUpon>IB0102.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0201.resx">
+      <DependentUpon>IB0201.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0202.resx">
+      <DependentUpon>IB0202.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0401.resx">
+      <DependentUpon>IB0401.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IB0501.resx">
+      <DependentUpon>IB0501.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IC0401.resx">
+      <DependentUpon>IC0401.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IC0501.resx">
+      <DependentUpon>IC0501.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IC0701.resx">
+      <DependentUpon>IC0701.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ID0401.resx">
+      <DependentUpon>ID0401.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ID0501.resx">
+      <DependentUpon>ID0501.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IE0401.resx">
+      <DependentUpon>IE0401.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IE0402.resx">
+      <DependentUpon>IE0402.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Xmlsendmsg.resx">
+      <DependentUpon>Xmlsendmsg.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="A0101.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="A0102.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="A0201.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="B0101.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="B0102.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="companyconfig.db" />
+    <None Include="GenericType_3.1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

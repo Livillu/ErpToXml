@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Allowance xsi:schemaLocation="urn:GEINV:eInvoiceMessage:B0401:3.1 B0401.xsd" xmlns="urn:GEINV:eInvoiceMessage:B0401:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Main>
+    <AllowanceNumber>AD483079932</AllowanceNumber>
+    <AllowanceDate>20180111</AllowanceDate>
+    <Seller>
+      <Identifier>22916864</Identifier>
+      <Name>沛鑫包裝科技股份有限公司</Name>
+      <Address>嘉義縣水上鄉中庄村7號</Address>
+      <PersonInCharge>黃福全</PersonInCharge>
+      <TelephoneNumber>05-2891306</TelephoneNumber>
+      <FacsimileNumber>05-2891212</FacsimileNumber>
+      <CustomerNumber>10172</CustomerNumber>
+    </Seller>
+    <Buyer>
+      <Identifier>22916864</Identifier>
+      <Name>品高企業股份有限公司</Name>
+      <Address>雲林縣斗六市中南路290巷10-2號(請款地)</Address>
+      <PersonInCharge>吳登良</PersonInCharge>
+      <TelephoneNumber>05-5518011#302.304</TelephoneNumber>
+      <FacsimileNumber>05-5511013</FacsimileNumber>
+      <CustomerNumber>10172</CustomerNumber>
+    </Buyer>
+    <AllowanceType>1</AllowanceType>
+  </Main>
+  <Details>
+    <ProductItem>
+      <OriginalInvoiceDate>20180110</OriginalInvoiceDate>
+      <OriginalInvoiceNumber>AD48307993</OriginalInvoiceNumber>
+      <OriginalDescription>數-第一銀行發財水350ML(圓瓶)</OriginalDescription>
+      <Quantity>15000</Quantity>
+      <Unit>PCS</Unit>
+      <UnitPrice>1.3</UnitPrice>
+      <Amount>19000</Amount>
+      <Tax>433</Tax>
+      <AllowanceSequenceNumber>1</AllowanceSequenceNumber>
+      <TaxType>1</TaxType>
+    </ProductItem>
+  </Details>
+  <Amount>
+    <TaxAmount>433</TaxAmount>
+    <TotalAmount>8666</TotalAmount>
+  </Amount>
+</Allowance>

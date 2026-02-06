@@ -1,0 +1,35 @@
+﻿[
+  {
+    "CancelInvoiceNumber": "AD48307992",
+    "InvoiceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:05:11",
+    "CancelReason": "發票開錯了",
+    "ReturnTaxDocumentNumber": "AC02145502",
+    "Remark": null
+  },
+  {
+    "CancelInvoiceNumber": "AD48307993",
+    "InvoiceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:05:11",
+    "CancelReason": "發票開錯了",
+    "ReturnTaxDocumentNumber": "AC02145502",
+    "Remark": null
+  },
+  {
+    "CancelInvoiceNumber": "AD48307994",
+    "InvoiceDate": "20180110",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "CancelDate": "20180111",
+    "CancelTime": "16:05:11",
+    "CancelReason": "發票開錯了",
+    "ReturnTaxDocumentNumber": "AC02145502",
+    "Remark": null
+  }
+]

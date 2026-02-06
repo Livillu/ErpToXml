@@ -1,0 +1,20 @@
+﻿[
+  {
+    "RejectInvoiceNumber": "AD48308000",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "RejectDate": "20180111",
+    "RejectTime": "17:06:09",
+    "Remark": null
+  },
+  {
+    "RejectInvoiceNumber": "AD48308001",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "RejectDate": "20180111",
+    "RejectTime": "17:06:09",
+    "Remark": null
+  }
+]

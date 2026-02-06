@@ -1,0 +1,109 @@
+﻿[
+  {
+    "InvoiceNumber": "AD48308000",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+  {
+    "InvoiceNumber": "AD48308001",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+ {
+    "InvoiceNumber": "AD48308002",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+  {
+    "InvoiceNumber": "AD48308003",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },{
+    "InvoiceNumber": "AD48308004",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+  {
+    "InvoiceNumber": "AD48308005",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },{
+    "InvoiceNumber": "AD48308006",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+  {
+    "InvoiceNumber": "AD48308007",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },{
+    "InvoiceNumber": "AD48308008",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  },
+  {
+    "InvoiceNumber": "AD48308009",
+    "InvoiceDate": "20180111",
+    "BuyerId": "22916864",
+    "SellerId": "22916864",
+    "ReceiveDate": "20180111",
+    "ReceiveTime": "16:56:37",
+    "BuyerRemark": null,
+    "Remark": null,
+    "BondedAreaConfirm": null
+  }
+]

@@ -1,0 +1,652 @@
+﻿[
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308000",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10551",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10551",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10551",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-玫瑰純露亮膚水(特色182C)",
+        "Quantity": 100.00,
+        "Unit": "PCS",
+        "UnitPrice": 53.00,
+        "Amount": 5300.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*220*77+0.5-0*125",
+        "RelateNumber": "testI_RelateNumber"
+      },
+      {
+        "Description": "數-玫瑰純露精華乳(特色182C)",
+        "Quantity": 100.00,
+        "Unit": "PCS",
+        "UnitPrice": 53.00,
+        "Amount": 5300.00,
+        "SequenceNumber": 2,
+        "Remark": "0.04*220*76+0.5-0*105",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 10600,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 530,
+      "TotalAmount": 11130,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 10600.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308001",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10550",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10550",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10550",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-CLC WATER水600ML(圓瓶)",
+        "Quantity": 9600.00,
+        "Unit": "PCS",
+        "UnitPrice": 1.93,
+        "Amount": 18528.00,
+        "SequenceNumber": 1,
+        "Remark": "0.035*250*105.5+0.5-0*75",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 18528,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 926,
+      "TotalAmount": 19454,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 18528.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308002",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10634",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10634",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10634",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-金鑾宮360CC",
+        "Quantity": 4800.00,
+        "Unit": "PCS",
+        "UnitPrice": 2.20,
+        "Amount": 10560.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*335*216.7-217*44",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 10560,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 528,
+      "TotalAmount": 11088,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 10560.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308003",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10576",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10576",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10576",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-第一銀行發財水350ML(圓瓶)",
+        "Quantity": 15000.00,
+        "Unit": "PCS",
+        "UnitPrice": 1.30,
+        "Amount": 19500.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*240*100+0.5-0*70",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 19500,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 975,
+      "TotalAmount": 20475,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 19500.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308004",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10224",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10224",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10224",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-JALCO-ORIENTAL SILK 1L",
+        "Quantity": 50.00,
+        "Unit": "PCS",
+        "UnitPrice": 100.00,
+        "Amount": 5000.00,
+        "SequenceNumber": 1,
+        "Remark": "0.05*340*154.5+1-0*245",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 5000,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 250,
+      "TotalAmount": 5250,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 5000.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308005",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10550",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10550",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10550",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-四季花園包裝飲用水500ML(圓瓶)",
+        "Quantity": 7200.00,
+        "Unit": "PCS",
+        "UnitPrice": 3.10,
+        "Amount": 22320.00,
+        "SequenceNumber": 1,
+        "Remark": "0.035*240*104.5+0.5-0*140",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 22320,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 1116,
+      "TotalAmount": 23436,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 22320.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308006",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10226",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10226",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10226",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-海翔天然鮪魚鬆80公克(六角瓶)",
+        "Quantity": 10000.00,
+        "Unit": "PCS",
+        "UnitPrice": 2.45,
+        "Amount": 24500.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*270*120+0.5-0*118",
+        "RelateNumber": "testI_RelateNumber"
+      },
+      {
+        "Description": "數-海翔天然鮪魚鬆35公克(六角瓶)",
+        "Quantity": 10000.00,
+        "Unit": "PCS",
+        "UnitPrice": 2.40,
+        "Amount": 24000.00,
+        "SequenceNumber": 2,
+        "Remark": "0.04*220*90+0.5-0*90",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 48500,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 2425,
+      "TotalAmount": 50925,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 48500.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308007",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10580",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10580",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10580",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-8.5天然鹼性水500ML圓瓶",
+        "Quantity": 200.00,
+        "Unit": "PCS",
+        "UnitPrice": 22.50,
+        "Amount": 4500.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*260*111+0.5-0*130",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 4500,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 225,
+      "TotalAmount": 4725,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 4500.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308008",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10529",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10529",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10529",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-大潤發液體芳香劑薰衣草香300ML(#564)",
+        "Quantity": 9600.00,
+        "Unit": "PCS",
+        "UnitPrice": 2.20,
+        "Amount": 21120.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*320*145+0.5-0*146",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 21120,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 1056,
+      "TotalAmount": 22176,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 21120.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  },
+  {
+    "Main": {
+      "InvoiceNumber": "AD48308009",
+      "InvoiceDate": "20180111",
+      "InvoiceTime": "08:00:00",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10634",
+        "RoleRemark": "testS_RoleRemark"
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": "dasesing@dasesing.com",
+        "CustomerNumber": "10634",
+        "RoleRemark": "testB_RoleRemark"
+      },
+      "CheckNumber": "10634",
+      "BuyerRemark": "4",
+      "MainRemark": "testMainRemark",
+      "CustomsClearanceMark": "1",
+      "Category": "01",
+      "RelateNumber": "testRelateNumber",
+      "InvoiceType": "07",
+      "GroupMark": "*",
+      "DonateMark": "0",
+      "Attachment": null,
+      "BondedAreaConfirm": null
+    },
+    "Details": [
+      {
+        "Description": "數-鄭成功祖廟360CC",
+        "Quantity": 4800.00,
+        "Unit": "PCS",
+        "UnitPrice": 2.20,
+        "Amount": 10560.00,
+        "SequenceNumber": 1,
+        "Remark": "0.04*335*216.5-217*44",
+        "RelateNumber": "testI_RelateNumber"
+      }
+    ],
+    "Amount": {
+      "SalesAmount": 10560,
+      "TaxType": "1",
+      "TaxRate": 0.05,
+      "TaxAmount": 528,
+      "TotalAmount": 11088,
+      "DiscountAmount": 0,
+      "OriginalCurrencyAmount": 10560.000,
+      "ExchangeRate": 1.000,
+      "Currency": "TWD"
+    }
+  }
+]

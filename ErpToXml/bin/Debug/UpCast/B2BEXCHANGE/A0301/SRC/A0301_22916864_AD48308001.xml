@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RejectInvoice xsi:schemaLocation="urn:GEINV:eInvoiceMessage:A0301:3.1 A0301.xsd" xmlns="urn:GEINV:eInvoiceMessage:A0301:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <RejectInvoiceNumber>AD48308001</RejectInvoiceNumber>
+  <InvoiceDate>20180111</InvoiceDate>
+  <BuyerId>22916864</BuyerId>
+  <SellerId>22916864</SellerId>
+  <RejectDate>20180111</RejectDate>
+  <RejectTime>17:02:44</RejectTime>
+  <RejectReason>不爽退回拒收發票號碼</RejectReason>
+</RejectInvoice>

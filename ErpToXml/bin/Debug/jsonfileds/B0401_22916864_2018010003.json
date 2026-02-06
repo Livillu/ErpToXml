@@ -1,0 +1,149 @@
+﻿[
+  {
+    "Main": {
+      "AllowanceNumber": "AD48307992",
+      "AllowanceDate": "20180111",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": null,
+        "CustomerNumber": "10551",
+        "RoleRemark": null
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "科毅研究開發股份有限公司",
+        "Address": "新北市淡水區中正東路二段27號29樓之7",
+        "PersonInCharge": "賴明三",
+        "TelephoneNumber": "06-3841268#2800",
+        "FacsimileNumber": "06-3842100",
+        "EmailAddress": "freya.chen@3dl.com.tw",
+        "CustomerNumber": "10551",
+        "RoleRemark": null
+      },
+      "AllowanceType": "1",
+      "Attachment": null
+    },
+    "Details": [
+      {
+        "OriginalInvoiceDate": "20180110",
+        "OriginalInvoiceNumber": "AD48307992",
+        "OriginalSequenceNumber": null,
+        "OriginalDescription": "數-金鑾宮360CC",
+        "Quantity": 0.000,
+        "Unit": "PCS",
+        "UnitPrice": 0.000000,
+        "Amount": 300.000000,
+        "Tax": 15,
+        "AllowanceSequenceNumber": "1",
+        "TaxType": "1"
+      }
+    ],
+    "Amount": {
+      "TaxAmount": 30,
+      "TotalAmount": 600
+    }
+  },
+  {
+    "Main": {
+      "AllowanceNumber": "AD48307993",
+      "AllowanceDate": "20180111",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": null,
+        "CustomerNumber": "10172",
+        "RoleRemark": null
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "品高企業股份有限公司",
+        "Address": "雲林縣斗六市中南路290巷10-2號(請款地)",
+        "PersonInCharge": "吳登良",
+        "TelephoneNumber": "05-5518011#302.304",
+        "FacsimileNumber": "05-5511013",
+        "EmailAddress": null,
+        "CustomerNumber": "10172",
+        "RoleRemark": null
+      },
+      "AllowanceType": "1",
+      "Attachment": null
+    },
+    "Details": [
+      {
+        "OriginalInvoiceDate": "20180110",
+        "OriginalInvoiceNumber": "AD48307993",
+        "OriginalSequenceNumber": null,
+        "OriginalDescription": "數-第一銀行發財水350ML(圓瓶)",
+        "Quantity": 15000.00,
+        "Unit": "PCS",
+        "UnitPrice": 1.30,
+        "Amount": 19000.00,
+        "Tax": 433,
+        "AllowanceSequenceNumber": "1",
+        "TaxType": "1"
+      }
+    ],
+    "Amount": {
+      "TaxAmount": 433,
+      "TotalAmount": 8666
+    }
+  },
+  {
+    "Main": {
+      "AllowanceNumber": "AD48307994",
+      "AllowanceDate": "20180111",
+      "Seller": {
+        "Identifier": "22916864",
+        "Name": "沛鑫包裝科技股份有限公司",
+        "Address": "嘉義縣水上鄉中庄村7號",
+        "PersonInCharge": "黃福全",
+        "TelephoneNumber": "05-2891306",
+        "FacsimileNumber": "05-2891212",
+        "EmailAddress": null,
+        "CustomerNumber": "10415",
+        "RoleRemark": null
+      },
+      "Buyer": {
+        "Identifier": "22916864",
+        "Name": "揚格食品(股)公司",
+        "Address": "新竹縣新豐鄉埔和村7鄰179號",
+        "PersonInCharge": "黎重利",
+        "TelephoneNumber": "03-5686898",
+        "FacsimileNumber": "03-5680806",
+        "EmailAddress": null,
+        "CustomerNumber": "10415",
+        "RoleRemark": null
+      },
+      "AllowanceType": "1",
+      "Attachment": null
+    },
+    "Details": [
+      {
+        "OriginalInvoiceDate": "20180110",
+        "OriginalInvoiceNumber": "AD48307994",
+        "OriginalSequenceNumber": null,
+        "OriginalDescription": "數-JALCO-ORIENTAL SILK 1L",
+        "Quantity": 50.00,
+        "Unit": "PCS",
+        "UnitPrice": 100.00,
+        "Amount": 5000.00,
+        "Tax": 347,
+        "AllowanceSequenceNumber": "1",
+        "TaxType": "1"
+      }
+    ],
+    "Amount": {
+      "TaxAmount": 347,
+      "TotalAmount": 6931
+    }
+  }
+]

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Allowance xsi:schemaLocation="urn:GEINV:eInvoiceMessage:B0101:3.1 B0101.xsd" xmlns="urn:GEINV:eInvoiceMessage:B0101:3.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Main>
+    <AllowanceNumber>AD48307985</AllowanceNumber>
+    <AllowanceDate>20180108</AllowanceDate>
+    <Seller>
+      <Identifier>22916864</Identifier>
+      <Name>沛鑫包裝科技股份有限公司</Name>
+      <Address>嘉義縣水上鄉中庄村7號</Address>
+      <PersonInCharge>黃福全</PersonInCharge>
+      <TelephoneNumber>05-2891306</TelephoneNumber>
+      <FacsimileNumber>05-2891212</FacsimileNumber>
+      <CustomerNumber>10015</CustomerNumber>
+    </Seller>
+    <Buyer>
+      <Identifier>22916864</Identifier>
+      <Name>登榮塑膠企業股份有限公司</Name>
+      <Address>台南縣柳營鄉柳營路一段226-1號</Address>
+      <TelephoneNumber>06-6220416</TelephoneNumber>
+      <FacsimileNumber>06-6220877</FacsimileNumber>
+      <CustomerNumber>10015</CustomerNumber>
+    </Buyer>
+    <AllowanceType>1</AllowanceType>
+  </Main>
+  <Details>
+    <ProductItem>
+      <OriginalInvoiceDate>20180108</OriginalInvoiceDate>
+      <OriginalInvoiceNumber>AD48307985</OriginalInvoiceNumber>
+      <OriginalDescription>成-愛若是原味優酪乳200毫升(四方瓶)</OriginalDescription>
+      <Quantity>7100</Quantity>
+      <Unit>PCS</Unit>
+      <UnitPrice>0.33</UnitPrice>
+      <Amount>2343</Amount>
+      <Tax>117</Tax>
+      <AllowanceSequenceNumber>1</AllowanceSequenceNumber>
+      <TaxType>1</TaxType>
+    </ProductItem>
+  </Details>
+  <Amount>
+    <TaxAmount>117</TaxAmount>
+    <TotalAmount>2343</TotalAmount>
+  </Amount>
+</Allowance>
